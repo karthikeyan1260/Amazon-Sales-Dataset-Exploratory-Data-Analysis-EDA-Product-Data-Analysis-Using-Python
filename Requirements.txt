@@ -1,0 +1,8 @@
+Important Libraries to Installed for Amazon Product Dataset for Exploratory Data Analysis
+
+NumPy
+Pandas
+Matplotlib
+Seaborn
+SciPy
+Jupyter Notebook
